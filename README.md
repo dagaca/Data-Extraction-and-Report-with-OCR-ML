@@ -32,8 +32,8 @@ A modular, production-ready Flask API that ingests PDF invoices, extracts struct
 
 1. **Clone project**  
    ```bash
-   git clone https://github.com/your-org/invoice-extraction.git
-   cd invoice-extraction
+   git clone https://github.com/dagaca/Data-Extraction-and-Report-with-OCR-ML.git
+   cd Data-Extraction-and-Report-with-OCR-ML
    ```
 
 
@@ -62,11 +62,13 @@ A modular, production-ready Flask API that ingests PDF invoices, extracts struct
 
 ## ⚙️ Configuration
 
-Create a `.env` file in the project root:
+Copy `.env.example` to `.env` in the project root and set a new, private API key. Do not commit your local `.env` file.
+
+Example configuration:
 
 ```env
 FLASK_ENV=development
-API_KEY=your_api_key_here
+COMMON_API_KEY=your_api_key_here
 OLLAMA_HOST=http://localhost:11434
 OLLAMA_MODEL=mistral
 ```
